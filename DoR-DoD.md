@@ -1,9 +1,9 @@
-#DoR 
+# DoR 
 Story is Clear
 Acceptancs criteria Defined
 Stackholders identified
 
-#DoD
+# DoD
 Sory implemented
 Tested
 Documented
